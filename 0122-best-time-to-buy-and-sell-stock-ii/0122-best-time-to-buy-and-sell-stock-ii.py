@@ -1,10 +1,10 @@
 class Solution:
-    def maxProfit(self, arr: List[int]) -> int:
-        prof = 0 
-        n = len(arr)
-        for i in range(1,n):
-            if arr[i] > arr[i-1]:
-                prof += arr[i] - arr[i-1]
+    def maxProfit(self, prices: list[int]) -> int:
+        curr = 0
+        for i in range(1,len(prices)):
+            diff = prices[i] - prices[i-1]
+            curr = max(curr,curr+diff)
 
-        return prof
+        return curr
+
         
