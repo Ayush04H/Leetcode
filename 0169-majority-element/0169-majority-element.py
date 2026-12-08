@@ -1,8 +1,8 @@
-from collections import Counter
 class Solution:
-    def majorityElement(self, nums: List[int]) -> int:
-        res = Counter(nums)
-        for key,val in res.items():
-            if val >len(nums)//2:
-                return key
+    def majorityElement(self, items: list[int]) -> int:
+        counts = dict(Counter(items))
+        threshold = len(items) // 2
+        for item, count in counts.items():
+            if count > threshold:
+                return item
         
