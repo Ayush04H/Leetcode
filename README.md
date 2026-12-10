@@ -97,6 +97,7 @@ Leetcode Questions
 | [1480-running-sum-of-1d-array](https://github.com/Ayush04H/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1603-running-sum-of-1d-array](https://github.com/Ayush04H/Leetcode/tree/master/1603-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Ayush04H/Leetcode/tree/master/1732-find-the-highest-altitude) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Ayush04H/Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1819-construct-the-lexicographically-largest-valid-sequence](https://github.com/Ayush04H/Leetcode/tree/master/1819-construct-the-lexicographically-largest-valid-sequence) |
 | [1849-maximum-absolute-sum-of-any-subarray](https://github.com/Ayush04H/Leetcode/tree/master/1849-maximum-absolute-sum-of-any-subarray) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/Ayush04H/Leetcode/tree/master/1878-check-if-array-is-sorted-and-rotated) |
@@ -139,6 +140,7 @@ Leetcode Questions
 | [0338-counting-bits](https://github.com/Ayush04H/Leetcode/tree/master/0338-counting-bits) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ayush04H/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1170-shortest-common-supersequence](https://github.com/Ayush04H/Leetcode/tree/master/1170-shortest-common-supersequence) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Ayush04H/Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1849-maximum-absolute-sum-of-any-subarray](https://github.com/Ayush04H/Leetcode/tree/master/1849-maximum-absolute-sum-of-any-subarray) |
 ## Queue
 |  |
