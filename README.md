@@ -88,6 +88,7 @@ Leetcode Questions
 | [0724-find-pivot-index](https://github.com/Ayush04H/Leetcode/tree/master/0724-find-pivot-index) |
 | [0792-binary-search](https://github.com/Ayush04H/Leetcode/tree/master/0792-binary-search) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/Ayush04H/Leetcode/tree/master/0882-peak-index-in-a-mountain-array) |
+| [0918-maximum-sum-circular-subarray](https://github.com/Ayush04H/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0925-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Ayush04H/Leetcode/tree/master/0925-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0948-sort-an-array](https://github.com/Ayush04H/Leetcode/tree/master/0948-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ayush04H/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -122,6 +123,7 @@ Leetcode Questions
 | [0191-number-of-1-bits](https://github.com/Ayush04H/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ayush04H/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Ayush04H/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0918-maximum-sum-circular-subarray](https://github.com/Ayush04H/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0925-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Ayush04H/Leetcode/tree/master/0925-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0948-sort-an-array](https://github.com/Ayush04H/Leetcode/tree/master/0948-sort-an-array) |
 ## Dynamic Programming
@@ -135,12 +137,14 @@ Leetcode Questions
 | [0152-maximum-product-subarray](https://github.com/Ayush04H/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Ayush04H/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0338-counting-bits](https://github.com/Ayush04H/Leetcode/tree/master/0338-counting-bits) |
+| [0918-maximum-sum-circular-subarray](https://github.com/Ayush04H/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1170-shortest-common-supersequence](https://github.com/Ayush04H/Leetcode/tree/master/1170-shortest-common-supersequence) |
 | [1849-maximum-absolute-sum-of-any-subarray](https://github.com/Ayush04H/Leetcode/tree/master/1849-maximum-absolute-sum-of-any-subarray) |
 ## Queue
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/Ayush04H/Leetcode/tree/master/0622-design-circular-queue) |
+| [0918-maximum-sum-circular-subarray](https://github.com/Ayush04H/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1951-find-the-winner-of-the-circular-game](https://github.com/Ayush04H/Leetcode/tree/master/1951-find-the-winner-of-the-circular-game) |
 ## Simulation
 |  |
@@ -398,4 +402,8 @@ Leetcode Questions
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ayush04H/Leetcode/tree/master/0169-majority-element) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/Ayush04H/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
