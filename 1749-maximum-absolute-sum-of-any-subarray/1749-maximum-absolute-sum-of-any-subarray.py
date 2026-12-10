@@ -8,4 +8,3 @@ class Solution:
             best_min = min(best_min , curr_min)
 
         return max(abs(best_max),abs(best_min))
-        
