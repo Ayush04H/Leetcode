@@ -95,6 +95,7 @@ Leetcode Questions
 | [1364-tuple-with-same-product](https://github.com/Ayush04H/Leetcode/tree/master/1364-tuple-with-same-product) |
 | [1477-product-of-the-last-k-numbers](https://github.com/Ayush04H/Leetcode/tree/master/1477-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/Ayush04H/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1567-maximum-length-of-subarray-with-positive-product](https://github.com/Ayush04H/Leetcode/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1603-running-sum-of-1d-array](https://github.com/Ayush04H/Leetcode/tree/master/1603-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Ayush04H/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Ayush04H/Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -140,6 +141,7 @@ Leetcode Questions
 | [0338-counting-bits](https://github.com/Ayush04H/Leetcode/tree/master/0338-counting-bits) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ayush04H/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1170-shortest-common-supersequence](https://github.com/Ayush04H/Leetcode/tree/master/1170-shortest-common-supersequence) |
+| [1567-maximum-length-of-subarray-with-positive-product](https://github.com/Ayush04H/Leetcode/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Ayush04H/Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1849-maximum-absolute-sum-of-any-subarray](https://github.com/Ayush04H/Leetcode/tree/master/1849-maximum-absolute-sum-of-any-subarray) |
 ## Queue
@@ -296,6 +298,7 @@ Leetcode Questions
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayush04H/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0680-valid-palindrome-ii](https://github.com/Ayush04H/Leetcode/tree/master/0680-valid-palindrome-ii) |
+| [1567-maximum-length-of-subarray-with-positive-product](https://github.com/Ayush04H/Leetcode/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [2456-construct-smallest-number-from-di-string](https://github.com/Ayush04H/Leetcode/tree/master/2456-construct-smallest-number-from-di-string) |
 ## Prefix Sum
 |  |
